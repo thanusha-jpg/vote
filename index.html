@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Representative Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Class Representative Voting System</h1>
+
+    <div class="container">
+        <div class="candidate">
+            <h2>Candidate A</h2>
+            <button onclick="vote('A')">Vote</button>
+            <p>Votes: <span id="voteA">0</span></p>
+        </div>
+
+        <div class="candidate">
+            <h2>Candidate B</h2>
+            <button onclick="vote('B')">Vote</button>
+            <p>Votes: <span id="voteB">0</span></p>
+        </div>
+    </div>
+
+    <button onclick="showWinner()" class="result-btn">Show Result</button>
+
+    <h2 id="winner"></h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
